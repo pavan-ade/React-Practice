@@ -1,0 +1,17 @@
+.error-message {
+  display: block;
+  color: red;
+  padding: 2px;
+  margin: 5px;
+  font-size: 12px;
+}
+.other-city {
+  display: block;
+  margin: 5px;
+  padding: 2px;
+}
+.city {
+  outline: none;
+  margin: 5px;
+  padding: 2px;
+}

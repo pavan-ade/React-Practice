@@ -1,0 +1,14 @@
+.cardImg img{
+    width: 300px;
+    height: auto;
+    margin-right: 10px;
+}
+.cloth-card{
+    display: flex;
+    flex-wrap: nowrap;
+    padding: 5px;
+    margin: 5px;
+    border: 2px solid #00C756;
+    text-align: left;
+    align-items: center;
+}

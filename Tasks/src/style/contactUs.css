@@ -1,0 +1,26 @@
+.form-gender {
+  display: flex;
+  flex-wrap: nowrap;
+}
+.form-container {
+  margin: 10px;
+  font-size: 18px;
+}
+.form-container > div {
+  margin: 5px;
+}
+.form-container > div > label{
+  margin-right: 10px;
+}
+input {
+  padding: 5px;
+  outline: none;
+  border: 1px solid #004030;
+}
+.error{
+    position: absolute;
+}
+.error-massage{
+    color: #bd1515;
+    font-size: 13px;
+}
